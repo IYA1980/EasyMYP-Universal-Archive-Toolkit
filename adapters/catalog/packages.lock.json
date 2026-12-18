@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "adapter.myp": {
+        "type": "Project",
+        "dependencies": {
+          "Adapters.Common": "[0.2.0, )",
+          "Universal.Core": "[0.2.0, )"
+        }
+      },
+      "adapter.zip": {
+        "type": "Project",
+        "dependencies": {
+          "Adapters.Common": "[0.2.0, )",
+          "Universal.Core": "[0.2.0, )"
+        }
+      },
+      "adapters.common": {
+        "type": "Project",
+        "dependencies": {
+          "Universal.Core": "[0.2.0, )"
+        }
+      },
+      "universal.core": {
+        "type": "Project"
+      }
+    }
+  }
+}

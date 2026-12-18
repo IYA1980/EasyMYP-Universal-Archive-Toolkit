@@ -1,0 +1,20 @@
+Third-party notices for v0.3.0-rc.3 source candidate
+
+New owned code/docs: GPL-2.0-only; see LICENSE. Legacy/quarantined EasyMYP/SharpZipLib/assets/dictionaries are not included or relicensed.
+
+The product references installed .NET10 standard libraries. .NET runtime and compiler retain their own MIT and third-party terms; see https://github.com/dotnet/runtime/blob/main/LICENSE.TXT and THIRD-PARTY-NOTICES.TXT. No self-contained runtime is distributed in this source candidate.
+
+Optional independent developer validator packages (not product runtime dependencies):
+fast-deep-equal 3.1.3 — MIT; https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz; full notice: LICENSES/developer-dependencies/fast-deep-equal.txt
+require-from-string 2.0.2 — MIT; https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz; full notice: LICENSES/developer-dependencies/require-from-string.txt
+json-schema-traverse 1.0.0 — MIT; https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz; full notice: LICENSES/developer-dependencies/json-schema-traverse.txt
+ajv 8.20.0 — MIT; https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz; full notice: LICENSES/developer-dependencies/ajv.txt
+fast-uri 3.1.9 — BSD-3-Clause; https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz; full notice: LICENSES/developer-dependencies/fast-uri.txt
+
+package-lock.json pins distribution integrity. Node is optional developer infrastructure and is not bundled. ZIP rules are referenced through PKWARE APPNOTE (https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT), not reproduced. Microsoft native API documentation and RFC1951 describe interfaces/formats; their implementation code was not copied.
+
+## EasyMYP research origin
+
+This toolkit starts from research of WarEmu/EasyMYP, baseline commit 9728b4f491aae4773b15c51dd6164173a9dca43c (https://github.com/WarEmu/EasyMYP). Its README credits Nicoli_s, Chryzo and Hadrian Aurelius; Max Hayman is the baseline commit author, not the sole original author. Historical notices include Copyright © perso 2008, Home 2009 (FileListCreator), and Chryzo 2011 (HashTesterConsole). These are retained as research attribution, not a claim that those parties authored the new toolkit or endorsed it. No legacy/quarantined implementation, old SharpZipLib DLL, icon or dictionary is distributed here; third-party rights are unchanged.
+
+Private CI also invokes official actions/upload-artifact v4.6.2 at ea165f8d65b6e75b540449e92b4886f43607fa02 (MIT). Full notice: LICENSES/ci-actions/upload-artifact.txt; source and digest in docs/provenance/P3_CI_ACTIONS.json. Action implementation/dependencies are fetched by GitHub, not bundled with product source.

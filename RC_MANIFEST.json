@@ -1,0 +1,914 @@
+{
+  "version": "0.3.0-rc.3",
+  "phase": "P3.2",
+  "default_action": "DENY",
+  "public_release_authorized": false,
+  "release_gate": "PENDING_GITHUB_ACTIONS_STANDARD_VALIDATION",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 1797,
+      "sha256": "7f6c202a7b0d62d20ee641c2130f27fb1bcfd5d7c34d9155e56213d0730b1457",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 396,
+      "sha256": "341b1db648bf2877992e6dfe8abf0272a0f56d395334463becc258a053c32365",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/catalog/Adapter.Catalog.csproj",
+      "bytes": 245,
+      "sha256": "e6fb65029e715d580564d6aeafd9f0bc74440bf86c3ec703a31ace33e8178944",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/catalog/BuiltInCatalog.cs",
+      "bytes": 432,
+      "sha256": "4ed95ed74085eb05c5e5099b99fbe49d35bc0b186ecb8f09c60700e192f0580e",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/catalog/packages.lock.json",
+      "bytes": 648,
+      "sha256": "c313f1eee67a269bbe3ab64b2a7537075646b1f08edb6dc6acbbe24658de3c8d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/common/Adapters.Common.csproj",
+      "bytes": 133,
+      "sha256": "eb33584f153e4ecfe846177424909c9b4f160cbdca45e22e6fbd8917c48071ba",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/common/Checksums.cs",
+      "bytes": 923,
+      "sha256": "afd19461c1fa5e4862384869c848edc083b93b0283391211537140f132d77366",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/common/DeflateInspector.cs",
+      "bytes": 4689,
+      "sha256": "c03b4b455dbc5070699ea73c1711e5ae1a29aa2f4cd31fcd1a741c98619898be",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/common/packages.lock.json",
+      "bytes": 135,
+      "sha256": "bccfe6ca5451f3a76573149ec7eb4576c90a53bc1796b64897c96b22cf4803b6",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/myp/Adapter.Myp.csproj",
+      "bytes": 196,
+      "sha256": "49ada70245f03b3fa3b0342425fbe1a52c3a0bb64da075fd1f14656624b85649",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/myp/MypAdapter.cs",
+      "bytes": 6469,
+      "sha256": "8c0e74e187a75cfa5a0a377e9564e23a6c981e96256754567928be436d80a715",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/myp/packages.lock.json",
+      "bytes": 280,
+      "sha256": "f6d898ee4ea768394ef80777159ad7d4e59ba1b750d5f21986dd5192c83979df",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/zip/Adapter.Zip.csproj",
+      "bytes": 196,
+      "sha256": "49ada70245f03b3fa3b0342425fbe1a52c3a0bb64da075fd1f14656624b85649",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/zip/packages.lock.json",
+      "bytes": 280,
+      "sha256": "f6d898ee4ea768394ef80777159ad7d4e59ba1b750d5f21986dd5192c83979df",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "adapters/zip/ZipAdapter.cs",
+      "bytes": 5992,
+      "sha256": "2567d48e08f747da2b51a9b3d7a14ce4cbe453a27ef7072d2ded33aa4e566f93",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3198,
+      "sha256": "53a2a7ae75302b975b5ede8989a199dd5254186517b15b7a7e19bd28927590ee",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1019,
+      "sha256": "edf7a68429c8ae3cd5e36614e760f4e4c7c27410617b1d7fd21014041502f661",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "Directory.Build.props",
+      "bytes": 401,
+      "sha256": "d44dde3dee50dfc79a96e84c2463f7a116f5b749b3ee05219cbd0c8cb2bd1e5b",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "docs/ADAPTER_DEVELOPER_GUIDE.md",
+      "bytes": 2601,
+      "sha256": "8598b77180f69fbe031dfb1d00b9b6fdea942821f0b5e645e23dbb0a5a361c38",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 1330,
+      "sha256": "9960c119de0517291d3350600511d57747112b42c5b9577c7f49135c7e31325a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "docs/CLI_API.md",
+      "bytes": 2826,
+      "sha256": "9cc55838a33f0e3e648de379a14be4a9aa926b6ec657fa51c6c40ae0f9e6fa27",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "bytes": 1984,
+      "sha256": "aa8f1d1dd2dc444fcc41a80eb7754b30969eceabe0ae66964af5c9a4fa79780a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "docs/provenance/P3_CI_ACTIONS.json",
+      "bytes": 1492,
+      "sha256": "b6fbe13e2c023b8653abeb38b732942495d56700acafc2e935a7fdf4ea0c4274",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "docs/provenance/P3_THIRD_PARTY_LICENSES.json",
+      "bytes": 1873,
+      "sha256": "41dc345d34c0c985f34bd0f5ab2e5a46d3dd7c3ab8c0ca7e263cd4c10da22491",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "docs/provenance/P3_VALIDATOR_DEPENDENCIES.json",
+      "bytes": 1718,
+      "sha256": "87fa42ecadca59de5c62125930ada9249f85d1de385e0d5fafd2aa5eb2d96adc",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "FORMAT_SUPPORT_MATRIX.md",
+      "bytes": 1147,
+      "sha256": "6074c8f1cac41c2f13631ea5e8e175c87f45b7379baa506ebd25612d6a467f09",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "global.json",
+      "bytes": 74,
+      "sha256": "3eaa1eb2653a1b3a27c75b46ccc509d7825a0862f30f1b450118d58884f9d83b",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+      "license": "GPL-2.0 license text (unchanged reference)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSES/ci-actions/upload-artifact.txt",
+      "bytes": 1097,
+      "sha256": "3e855ffa704114a51628ef8f0bf3aeb41728adf9d9070e263bf58aa5640b0eb5",
+      "license": "MIT",
+      "origin": "Official actions/upload-artifact license; exact fixed commit and license hash in P3_CI_ACTIONS.json",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSES/developer-dependencies/ajv.txt",
+      "bytes": 1090,
+      "sha256": "a05350a88e318e4f5f2c2a1ff1e2e88daa4dd38e6e78b71cccae422bdc762cc3",
+      "license": "MIT",
+      "origin": "Exact third-party notice; provenance P3_THIRD_PARTY_LICENSES.json",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSES/developer-dependencies/fast-deep-equal.txt",
+      "bytes": 1074,
+      "sha256": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a",
+      "license": "MIT",
+      "origin": "Exact third-party notice; provenance P3_THIRD_PARTY_LICENSES.json",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSES/developer-dependencies/fast-uri.txt",
+      "bytes": 1813,
+      "sha256": "b010b0dfdfdb23d7396e03b82cd4621fc9bb8f95d6b0aea70b9c24e12074c786",
+      "license": "BSD-3-Clause",
+      "origin": "Exact third-party notice; provenance P3_THIRD_PARTY_LICENSES.json",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSES/developer-dependencies/json-schema-traverse.txt",
+      "bytes": 1074,
+      "sha256": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a",
+      "license": "MIT",
+      "origin": "Exact third-party notice; provenance P3_THIRD_PARTY_LICENSES.json",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSES/developer-dependencies/require-from-string.txt",
+      "bytes": 1128,
+      "sha256": "6ee0feb1f6ef996ff5a68600f8cf98909cf412d39ef3cdceaefd87d636fa1b7f",
+      "license": "MIT",
+      "origin": "Exact third-party notice; provenance P3_THIRD_PARTY_LICENSES.json",
+      "publish_now": false
+    },
+    {
+      "path": "LICENSES/GPL-2.0.txt",
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+      "license": "GPL-2.0 license text (unchanged reference)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "NuGet.Config",
+      "bytes": 73,
+      "sha256": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 3753,
+      "sha256": "54c09d0347c80386f18c1f8f87c81207b27b55956eb0435d02cb3ceab46fd839",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "README.zh-TW.md",
+      "bytes": 2902,
+      "sha256": "09f41c7478a3b91b32762ce0ceec6ba599bdcc72968b7b89b32819e0965b38ef",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 1667,
+      "sha256": "f7af3618f334b5872a24075d0db4490b73f8c4dd5b98c538dafe839e3aafcec2",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "schemas/response-2.0.0.schema.json",
+      "bytes": 7626,
+      "sha256": "5d1df2dba1bdf7a57d786aefe31c9492840d16482fecd388e4518bc318fe4e5f",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1562,
+      "sha256": "897fbbdf407b48563f43d0328b251b9c51f508cb0aa74a7f57af2e5e9c0e981d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/cli/packages.lock.json",
+      "bytes": 871,
+      "sha256": "7158f517a6fc0ae7e7237140ef0e81eec8b37a140425e43d1b5dd2d5bc4cbc03",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/cli/Program.cs",
+      "bytes": 4435,
+      "sha256": "813be38a0e0efafc62d33343a96d2db94f3f21f6c07d99fad056aff065495e7f",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/cli/Universal.Cli.csproj",
+      "bytes": 261,
+      "sha256": "cff01991782ba116e65ad99fa1b2a648623adbb34b7dea70a68534763f19fb22",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/core/ArchiveEngine.cs",
+      "bytes": 3893,
+      "sha256": "1b571d6f3f91a2615ab6e398e6470db602961bd22252a125318fdc08f69c3a6a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/core/Contracts.cs",
+      "bytes": 3496,
+      "sha256": "fabf1e375cd5546988b100092c0d7a1b1fd18b35df8912bffecef47e3d557d0f",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/core/Extraction.cs",
+      "bytes": 7906,
+      "sha256": "6cb3ef77d20fe29f0567d81abe29905f13d97542414a80596f339c209ff1da44",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/core/packages.lock.json",
+      "bytes": 66,
+      "sha256": "a4364d81a6de2707d66fbced18fbbc926c882ab96e1d1aebbb17e871285b9d75",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/core/SafeInput.cs",
+      "bytes": 3746,
+      "sha256": "e3241175f1f2ac62095b524b1931119f201a9ca10b6435c9e16da017b781516c",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "src/core/Universal.Core.csproj",
+      "bytes": 35,
+      "sha256": "3e1a9f612f8cfcc2e2a8b2ef085685f9f3d1a55c4b901e8d88af6ec37d283195",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/adler.myp",
+      "bytes": 111,
+      "sha256": "e7a807fc2d86ed5351b3b0a4be2558d9540c0ef178ab894c2f852c6f0dc32045",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/bomb.zip",
+      "bytes": 1115,
+      "sha256": "c763a2f0790b63db008b44ca07cf1c56276b5a0d8095bdf9a25b8a289ac1484d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/count.zip",
+      "bytes": 141,
+      "sha256": "0d0feb82dbd8152ad12759cc7be75ea7042fc50a64486ad3f3117925b61a05a1",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/crc.myp",
+      "bytes": 103,
+      "sha256": "25b69dfd608d762b9778c04d66e3d213ca68b10e5e0e493eae11aa613b5d8ce7",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/crc.zip",
+      "bytes": 141,
+      "sha256": "c581fbc028beea5f98c6dca911bbe7468f53f1a9c0a22452aa16b37b3026e410",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/cycle.myp",
+      "bytes": 103,
+      "sha256": "b2ff42be0cfdadb86b232038c91d2e706806cdaa04ba1c2c8051d5b0d926950e",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/deflated.myp",
+      "bytes": 111,
+      "sha256": "e9eb4fdd9ac0467b2a90b52dc1dd13a59a40f4a9f2e08ae9e586c721b1229341",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/descriptor-flag.zip",
+      "bytes": 141,
+      "sha256": "213dc6030de70c30387482319dfdc7cf959f3cafbfd1470bf535628f24de052d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/empty.zip",
+      "bytes": 22,
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/encrypted.zip",
+      "bytes": 141,
+      "sha256": "106a39ca0a88e0239c9a6b446e82f5e2aec3398a74f99f29d1b9375ed00f7f70",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/fake.myp",
+      "bytes": 4,
+      "sha256": "aad062079f48b39340b01f89f9648d4540c1d3f9cd1b9ba146869d8ad816033a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/fake.zip",
+      "bytes": 141,
+      "sha256": "d428ce9b9c266b5c2c40a04621543943f9216a5acbc94a23633a3a6d190c031f",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/metadata-0.myp",
+      "bytes": 95,
+      "sha256": "99b9afb10e8daed55f82fd410bbe241a32a7aeda9a72c807996c1c14ddfd6cc1",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/metadata-135.myp",
+      "bytes": 230,
+      "sha256": "b2232e581d41661820a66a63b82e71a8c1133749e33edcd2e044102af538792e",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/metadata-136.myp",
+      "bytes": 231,
+      "sha256": "fae89a532fbdb80fb37324206b12163535df22db9587c9878d7171fe7f633e86",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/metadata-137.myp",
+      "bytes": 232,
+      "sha256": "3b3db0e65250b5b09b4b5fd69415ed311ef25cf75c41a36746739bb322f04137",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/method.myp",
+      "bytes": 103,
+      "sha256": "1a69d925a7fda0c4f4b95bfe92c3ad81b8eed7f2a5d8b10d9f60f24f433b7c2a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/method.zip",
+      "bytes": 141,
+      "sha256": "0a78307d60c095585a427bfcdfb2289dafb4d2b90e56f1a7c7e6ca31ab4b3902",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/multi.myp",
+      "bytes": 150,
+      "sha256": "08a5aa4adcdf957ab40716ae7562d2864ee2dca87970738a7bd0863c05d6a74e",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/normal.myp",
+      "bytes": 103,
+      "sha256": "707ac8305432163f71e008434023ae93aae595769e1441f0f5c4b38e1a011b07",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/normal.zip",
+      "bytes": 141,
+      "sha256": "86f5e126e2906d8be89b94602cb29ce59504f58e851552fc996ce98dcb04c3f7",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/offset.myp",
+      "bytes": 103,
+      "sha256": "3903609dee5697ae2c50c4c807145ff40c21d66d0292b5fe294d40538c48091a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/offset.zip",
+      "bytes": 141,
+      "sha256": "1eec6c0b08e3ec2b6f5dd9ef5acc061a6905778c6281467fa31fc583ae459bb8",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/overflow.myp",
+      "bytes": 103,
+      "sha256": "8b83abe33a1f7af25de302e0eeca1f8694daec2372b14b3671a3e84415b2d970",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/overlap.myp",
+      "bytes": 103,
+      "sha256": "977b9c002fd6bf9b220917044a2e66d4d2461b2c461facf6d4e9105392de35e3",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/overlap.zip",
+      "bytes": 141,
+      "sha256": "8e2320c486e9538e6fa0c3d2f5537874ed05317060d8f40bd56c48dd58ab76bf",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/payload-overlap.myp",
+      "bytes": 150,
+      "sha256": "e0d2a3f92526e59117f9ab328f0544413357056b17cabf3222b3c4f78305a147",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/size-lie.zip",
+      "bytes": 1115,
+      "sha256": "3e5343e71d8b1d6e79b10a495f9d24f15837d95d0aedfd54274ddb342220e051",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/stored.zip",
+      "bytes": 139,
+      "sha256": "73dd87b18a10549a835049ea5c7977ae2ccde9102593917b94bbbc6cf1fbb0a0",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/table-overlap.myp",
+      "bytes": 150,
+      "sha256": "0e92cd4555a1d1de1562287d462fcbd1761f323237ab4ce1c5de506e2a91b0bb",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/truncated.myp",
+      "bytes": 102,
+      "sha256": "4349738295cd18128d78f9289f3c1280b7c13a98f3e83cbc939a3eb75cdfb82a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/truncated.zip",
+      "bytes": 133,
+      "sha256": "4ed7022a7771e7bde543c2484f74a28f2f40b1c34f2baa95d9daa63643245ae0",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/unknown.bin",
+      "bytes": 24,
+      "sha256": "a03a042ea87c86d2787658935b55f1d2cceb679845dcb303188efc6a186667c2",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/version.myp",
+      "bytes": 103,
+      "sha256": "000779290bbc0c41db8ae5206e24c4d36b20ab8be941e4eb271fe689c876f55c",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/generated/zlib-header.myp",
+      "bytes": 111,
+      "sha256": "563bf5806ee4df9f31802616a5c00aeb74cc21879942251302aafe955368e4e1",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/fixtures/synthetic/manifest.json",
+      "bytes": 5185,
+      "sha256": "235845ebf794f156a8558e58fb38d00956a1e45563a93b75548b5b570bbaba71",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Artificial fixture/generated corpus from owned Fixtures.cs",
+      "publish_now": false
+    },
+    {
+      "path": "tests/P31Tests.cs",
+      "bytes": 4882,
+      "sha256": "784bb0c7d9199cce342f21cbaaad4f225e55ebaf6d1bf1da69a8b21daa0d3db1",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/P3Tests.cs",
+      "bytes": 13471,
+      "sha256": "b35e87717cbad8edddfc0024918f91ffd0c49a7440f660d2af6e8e075f303014",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/packages.lock.json",
+      "bytes": 648,
+      "sha256": "c313f1eee67a269bbe3ab64b2a7537075646b1f08edb6dc6acbbe24658de3c8d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/Program.cs",
+      "bytes": 7234,
+      "sha256": "845197a9e5ecca9bd91557cf76e005d38e4346140069ec0bba53d141c8d68cd4",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/run-cli.mjs",
+      "bytes": 5741,
+      "sha256": "0a7120f8659e9ed03bc393ae1ea94811db31cf20dbb0df71d2d8ff215b295c6d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/run-p3-cli.mjs",
+      "bytes": 4849,
+      "sha256": "f1105d8ca467ad2fdf2cb5c3506044ce3084f4e9a98228e4ad678672b783f90d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/run-p31-release.mjs",
+      "bytes": 5558,
+      "sha256": "45392a6f12257a70884f53c1261cadb0e368b60d318db0643cc6823d34528468",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tests/Universal.Tests.csproj",
+      "bytes": 470,
+      "sha256": "5b339713ed2cadb21f958acbe1bc88ebcfb7dcbf1a677bc18c8078f06119cee0",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES",
+      "bytes": 2724,
+      "sha256": "284faaf5908c50ef02d59ca202e4d85b9a17fd265964ffe06f0b4be0909b60fd",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/build-managed.mjs",
+      "bytes": 2862,
+      "sha256": "b00366ee2fa3ab2a5ccd3adc53b3cccbbeb280256aa9926634fc113b14d4044b",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/BuildGlobalUsings.cs",
+      "bytes": 221,
+      "sha256": "f7ea7fe8a66159d8c7c655ec5f5a89628b0a8419b1875ba9c3800c171b42e5f7",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/check-standard-build.mjs",
+      "bytes": 1397,
+      "sha256": "d2f7d352180f1fd49be83fc6b7fce6aab668059adf807abb9bd9fda3d275a79c",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/fixture-generator/FixtureGenerator.csproj",
+      "bytes": 102,
+      "sha256": "f9e8b18b6f0234db1aad3df27c48cf34a08b466c3001eff33a69a892ff2e8e50",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/fixture-generator/Fixtures.cs",
+      "bytes": 4166,
+      "sha256": "b7ee6f26fbd359cf75f85ab5d7620be2db2c9cc6729d93f769bf12f77bd20a79",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/fixture-generator/packages.lock.json",
+      "bytes": 66,
+      "sha256": "a4364d81a6de2707d66fbced18fbbc926c882ab96e1d1aebbb17e871285b9d75",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/fixture-generator/Program.cs",
+      "bytes": 117,
+      "sha256": "385dee3f156579503e0b380f58e3e66bb38fb8de336cf5e84ae9494641e87fde",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/myp-regression/Myp.Regression.csproj",
+      "bytes": 332,
+      "sha256": "9cf526629e895228e84b752c421bc37921e4253073da947172bd452bf5c253d9",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/myp-regression/packages.lock.json",
+      "bytes": 479,
+      "sha256": "155b55906f4f582dc301b317f5989dd72e1d2afbe38d824fa00f05ce82224716",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/myp-regression/Program.cs",
+      "bytes": 3234,
+      "sha256": "26f36b4a70c3ed9b231db8afc7ec03f7f0f0187fa100d8c440d213925c1c111a",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/schema-validation/package-lock.json",
+      "bytes": 2099,
+      "sha256": "73fe368bc08cb6cfdfa91a4c76d4880d158f4aafc14ee209ab31f41f9782bb2e",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/schema-validation/package.json",
+      "bytes": 181,
+      "sha256": "c0f45f9636c6e646c139df5736cc3fed466dda67bf0a151c0a3d90fab12b7ab4",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/schema-validation/validate.mjs",
+      "bytes": 815,
+      "sha256": "87b07ab43516a13e668cf78f610a917fe143fdc8f10124b07d97e551f8f328a9",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/validate-standard.mjs",
+      "bytes": 2924,
+      "sha256": "8b38d8f2a78873d8332d9e311226d877386faae564a98c41cd38f118e4e1d72f",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/watchdog/packages.lock.json",
+      "bytes": 66,
+      "sha256": "a4364d81a6de2707d66fbced18fbbc926c882ab96e1d1aebbb17e871285b9d75",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/watchdog/Program.cs",
+      "bytes": 2185,
+      "sha256": "3036ed8c758b14897ce7a4cbcde500252678f49edaf1325ae25fe83a8729582d",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "tools/watchdog/Watchdog.csproj",
+      "bytes": 102,
+      "sha256": "f9e8b18b6f0234db1aad3df27c48cf34a08b466c3001eff33a69a892ff2e8e50",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    },
+    {
+      "path": "VALIDATION_STATUS.md",
+      "bytes": 696,
+      "sha256": "f971e4e518b77893f5c61c9ffcd9286d874a257afbd2d454dd404cb1b0336be1",
+      "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
+      "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
+      "publish_now": false
+    }
+  ],
+  "private_github_upload_authorized": true
+}

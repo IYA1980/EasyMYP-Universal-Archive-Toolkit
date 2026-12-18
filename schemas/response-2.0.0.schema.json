@@ -1,0 +1,397 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/easymyp/schemas/response-2.0.0.json",
+  "title": "Universal Archive Response 2.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "tool_version",
+    "operation",
+    "format",
+    "status",
+    "source",
+    "probes",
+    "entries",
+    "diagnostics",
+    "capabilities",
+    "limits",
+    "extraction"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "tool_version": {
+      "type": "string"
+    },
+    "operation": {
+      "type": "string"
+    },
+    "format": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "observed",
+        "verified",
+        "unknown",
+        "unsupported",
+        "invalid",
+        "limit",
+        "cancelled",
+        "timeout",
+        "io",
+        "usage"
+      ]
+    },
+    "source": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/source"
+        }
+      ]
+    },
+    "probes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/probe"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "diagnostics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/diagnostic"
+      }
+    },
+    "capabilities": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/capabilities"
+        }
+      ]
+    },
+    "limits": {
+      "$ref": "#/$defs/limits"
+    },
+    "extraction": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/extraction"
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "length",
+        "sha256",
+        "unchanged"
+      ],
+      "properties": {
+        "length": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          ]
+        },
+        "unchanged": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "probe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "adapter",
+        "state",
+        "confidence",
+        "reason"
+      ],
+      "properties": {
+        "adapter": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "unknown",
+            "recognized"
+          ]
+        },
+        "confidence": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "stored_size",
+        "size",
+        "metadata"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stored_size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    },
+    "diagnostic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "message",
+        "severity",
+        "entry_id"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ]
+        },
+        "entry_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "list",
+        "structure",
+        "payload",
+        "write",
+        "scope",
+        "unsupported",
+        "extract"
+      ],
+      "properties": {
+        "list": {
+          "type": "boolean"
+        },
+        "structure": {
+          "type": "boolean"
+        },
+        "payload": {
+          "type": "boolean"
+        },
+        "write": {
+          "const": false
+        },
+        "scope": {
+          "type": "string"
+        },
+        "unsupported": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "extract": {
+          "type": "boolean"
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_input_bytes",
+        "max_read_bytes",
+        "max_entries",
+        "max_tables",
+        "max_entry_bytes",
+        "max_total_bytes",
+        "max_ratio",
+        "timeout_ms",
+        "max_memory_bytes"
+      ],
+      "properties": {
+        "max_input_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_read_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_entries": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_tables": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_entry_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_total_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_ratio": {
+          "type": "number",
+          "minimum": 1
+        },
+        "max_memory_bytes": {
+          "type": "integer",
+          "minimum": 1048576
+        }
+      }
+    },
+    "extraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "plan_only",
+        "output_directory",
+        "items"
+      ],
+      "properties": {
+        "plan_only": {
+          "type": "boolean"
+        },
+        "output_directory": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/extraction_item"
+          }
+        }
+      }
+    },
+    "extraction_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entry_id",
+        "original_name",
+        "output_name",
+        "expected_size",
+        "status",
+        "sha256",
+        "reason"
+      ],
+      "properties": {
+        "entry_id": {
+          "type": "string"
+        },
+        "original_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "output_name": {
+          "type": "string",
+          "pattern": "^entry-[0-9]+-[0-9a-f]{16}\\.bin$"
+        },
+        "expected_size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "enum": [
+            "planned",
+            "extracted",
+            "failed"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

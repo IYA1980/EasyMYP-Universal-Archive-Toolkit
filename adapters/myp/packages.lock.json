@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "adapters.common": {
+        "type": "Project",
+        "dependencies": {
+          "Universal.Core": "[0.2.0, )"
+        }
+      },
+      "universal.core": {
+        "type": "Project"
+      }
+    }
+  }
+}

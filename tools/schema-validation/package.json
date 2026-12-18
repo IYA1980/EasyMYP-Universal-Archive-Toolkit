@@ -1,0 +1,10 @@
+{
+  "name": "easymyp-schema-validation",
+  "version": "0.3.0-rc.1",
+  "private": true,
+  "license": "GPL-2.0-only",
+  "type": "module",
+  "dependencies": {
+    "ajv": "8.20.0"
+  }
+}

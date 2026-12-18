@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: GPL-2.0-only
+// Explicit-input PRIVATE regression; never writes decoded game resources.
+using EasyMyp.Universal;using EasyMyp.Adapters;using System.Text.Json;using System.Buffers.Binary;using System.IO.Compression;
+if(args.Length!=2){Console.Error.WriteLine("Usage: Myp.Regression ARCHIVE PRIVATE_REPORT");return 2;}
+using var input=new SafeInput(args[0],new(MaxInputBytes:8L<<30,MaxReadBytes:32L<<30,MaxEntries:200000,MaxEntryBytes:128L<<20,MaxTotalBytes:8L<<30,MaxRatio:2000,TimeoutMs:600000,MaxMemoryBytes:512L<<20));
+var before=input.Hash();var adapter=new MypAdapter();var entries=adapter.Read(input,false,"strict").Entries;var rows=new List<object>();int strictPass=0,compatPass=0,crcPass=0;var watch=System.Diagnostics.Stopwatch.StartNew();
+foreach(var e in entries.Where(e=>Convert.ToInt32(e.Metadata["compression_method"])==1)){
+ input.Check();long data=Convert.ToInt64(e.Metadata["data_offset"]);DeflateInfo? info=null;string? structureError=null;long? trailer=null;uint? crc=null,adler=null,storedAdler=null;string? rawError=null;
+ try{using var s=input.View(data+2,e.StoredSize-2);info=DeflateInspector.Inspect(s,input,e.Size);trailer=e.StoredSize-2-info.ConsumedBytes;if(trailer>=4)storedAdler=BinaryPrimitives.ReadUInt32BigEndian(input.At(data+2+info.ConsumedBytes,4));}catch(ArchiveFault x){structureError=x.Message;}
+ try{using var s=input.View(data+2,info?.ConsumedBytes??e.StoredSize-2);using var decoded=new DeflateStream(s,CompressionMode.Decompress);var c=Checksums.Consume(decoded,input,e.Size);crc=c.Crc;adler=c.Adler;}catch(Exception x)when(x is ArchiveFault or InvalidDataException){rawError=x.Message;}
+ uint expected=Convert.ToUInt32(e.Metadata["descriptor_crc32"]?.ToString(),16);bool crcMatch=crc==expected;if(crcMatch)crcPass++;
+ string Mode(string mode){try{return adapter.Decode(input,e,mode);}catch(ArchiveFault x){return x.Code+":"+x.Message;}catch(InvalidDataException x){return "invalid:"+x.Message;}}
+ string strict=Mode("strict"),compat=Mode("compatibility");if(strict=="verified")strictPass++;if(compat=="verified")compatPass++;
+ rows.Add(new{entry_id=e.Id,stored_size=e.StoredSize,expected_size=e.Size,deflate_ended=info!=null,deflate_output_bytes=info?.OutputBytes,deflate_consumed_bytes=info?.ConsumedBytes,padding_bits=info?.PaddingBits,padding_zero=info?.PaddingZero,trailer_bytes=trailer,truncated_deflate=info==null,truncated_trailer=trailer<4,extra_trailing_bytes=trailer>4?trailer-4:0,structure_error=structureError,raw_decode_error=rawError,descriptor_crc_matches=crcMatch,adler_matches=storedAdler!=null&&storedAdler==adler,strict,compatibility=compat});
+}
+var after=input.Hash();var report=new{phase="P3-D",archive_sha256=before,source_unchanged=before==after,entries=entries.Count,method1=rows.Count,strict_verified=strictPass,compatibility_verified=compatPass,crc_matches=crcPass,elapsed_ms=watch.ElapsedMilliseconds,rows};using var file=new FileStream(args[1],FileMode.CreateNew,FileAccess.Write);JsonSerializer.Serialize(file,report,new JsonSerializerOptions{WriteIndented=true});Console.WriteLine(JsonSerializer.Serialize(new{entries=entries.Count,method1=rows.Count,strictPass,compatPass,crcPass,unchanged=before==after}));return before==after?0:1;

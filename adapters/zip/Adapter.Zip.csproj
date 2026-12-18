@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="../../src/core/Universal.Core.csproj" /><ProjectReference Include="../common/Adapters.Common.csproj" /></ItemGroup></Project>

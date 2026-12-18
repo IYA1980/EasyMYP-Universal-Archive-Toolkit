@@ -1,0 +1,23 @@
+# Preparation only: no repository is initialized.
+/private/
+/bin/
+/obj/
+**/bin/
+**/obj/
+*.myp
+*.uop
+*.pdb
+*.dll
+*.exe
+*.zip
+*.7z
+*.rar
+# This is not a release filter. PUBLIC_RELEASE_ALLOWLIST.json is authoritative.
+
+/artifacts/
+
+**/node_modules/
+/release-candidates/
+!/tests/fixtures/synthetic/generated/*.myp
+!/tests/fixtures/synthetic/generated/*.zip
+!/tests/fixtures/synthetic/generated/*.bin

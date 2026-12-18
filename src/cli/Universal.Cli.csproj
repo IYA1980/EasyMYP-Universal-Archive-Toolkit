@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType></PropertyGroup><ItemGroup><ProjectReference Include="../core/Universal.Core.csproj" /><ProjectReference Include="../../adapters/catalog/Adapter.Catalog.csproj" /></ItemGroup></Project>

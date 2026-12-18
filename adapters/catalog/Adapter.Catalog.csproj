@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="../../src/core/Universal.Core.csproj" /><ProjectReference Include="../myp/Adapter.Myp.csproj" /><ProjectReference Include="../zip/Adapter.Zip.csproj" /></ItemGroup></Project>
