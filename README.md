@@ -1,6 +1,6 @@
 # EasyMYP Universal Archive Toolkit — v0.3.0-rc.4
 
-**Private release-candidate preparation. Not published; release readiness is BLOCKED pending a standard build/test on an officially supported host.**
+**Private reviewed candidate. Scoped platform and P3.3 gates passed; public release awaits explicit Human authorization.**
 
 A format-neutral .NET10 headless library and CLI, starting with MYP research and a real classic ZIP adapter. New owned source/documents are GPL-2.0-only. Existing third-party rights are unchanged.
 
@@ -32,7 +32,7 @@ dotnet artifacts/managed/Universal.Cli.dll extract tests/fixtures/synthetic/gene
 
 Omit --plan only when you intend to create output files. The directory must not exist and its parent must exist; output is flat entry-index/hash-derived .bin names. ZIP original names are metadata, never filesystem paths. MYP names are not guessed. Use repeated --entry ID to select entries. Do not interpret a partial directory or missing result record as successful extraction.
 
-The Node build fallback defaults to the documented installed Windows SDK/reference pack and is a developer tool, not a runtime dependency of compiled product DLLs. Official Linux/macOS execution is NOT RUN; live extraction there is deliberately unavailable.
+The Node build fallback defaults to the documented installed Windows SDK/reference pack and is a developer tool, not a runtime dependency of compiled product DLLs. Official Linux/macOS standard build/read/plan acceptance passed; live extraction there is deliberately unavailable.
 
 ## Tests
 

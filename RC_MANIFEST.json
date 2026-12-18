@@ -1,9 +1,9 @@
 {
   "version": "0.3.0-rc.4",
-  "phase": "P3.2",
+  "phase": "P3.3",
   "default_action": "DENY",
   "public_release_authorized": false,
-  "release_gate": "PENDING_GITHUB_ACTIONS_STANDARD_VALIDATION",
+  "release_gate": "PENDING_HUMAN_PUBLIC_AUTHORIZATION",
   "files": [
     {
       "path": ".github/workflows/ci.yml",
@@ -295,16 +295,16 @@
     },
     {
       "path": "README.md",
-      "bytes": 3753,
-      "sha256": "b5a3027454d15443345ca74fe32e0962759e80cff7815c6533fe40d499ea21ab",
+      "bytes": 3748,
+      "sha256": "b2faeb9d85420e60bb0ce41df00693add8868b55ddb25bd5e20a1161a81d181a",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
     },
     {
       "path": "README.zh-TW.md",
-      "bytes": 2902,
-      "sha256": "6b2bf35349cbd9a0e7affcc966c6a80ad1e9fae984744d2af76d3e1390f32abc",
+      "bytes": 2892,
+      "sha256": "2d25139005cca875110dd8c2e141b6c10b18ef477611ad16416b63488252afea",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -903,8 +903,8 @@
     },
     {
       "path": "VALIDATION_STATUS.md",
-      "bytes": 696,
-      "sha256": "38d6088f3877279a6d8f714584fb7c82dadbe0d24323d087118c470c16b18b07",
+      "bytes": 1323,
+      "sha256": "34682b7fa750c3bec896d7f8b113603a445126aa402ba20f6b4f05b8ba04289a",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false

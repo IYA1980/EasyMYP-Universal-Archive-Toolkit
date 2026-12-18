@@ -1,6 +1,6 @@
 # EasyMYP 通用資源解析框架 — v0.3.0-rc.4
 
-這是**私人準備的候選版本，尚未公開發布**。官方支援平台的標準建置／測試證據尚未取得，發布就緒門檻維持 BLOCKED。
+這是**私人候選版本，尚未公開發布**。標準平台與 P3.3 範圍內驗收已通過，等待 Human 最終公開授權。
 
 通用核心不含 MYP/ZIP 專屬結構；目前有實際運作的 MYP v5 與 classic ZIP Adapter。新有權程式與文件採 GPL-2.0-only；第三方授權另行保留。
 
@@ -25,7 +25,7 @@ dotnet artifacts/managed/Universal.Cli.dll extract tests/fixtures/synthetic/gene
 
 預覽不寫檔。需要單一／多個資源時加入重複的 --entry ID；不指定則是完整支援範圍內的檔案資源。symlink／目錄 entry 目前明確拒絕，不會建立連結。每個成功檔案有結果紀錄與 SHA256；沒有成功紀錄的殘留目錄／檔案不得當完成成果。
 
-標準 SDK 在這台 Windows10Pro20H2 的編譯器啟動仍遇 CET；已保留測過的 managed compiler 替代路徑，未降低安全防護。Linux/macOS CI 只有設定，尚未實際跑過，抽取保持不開放。
+標準 SDK 在這台 Windows10Pro20H2 的編譯器啟動仍遇 CET；已保留測過的 managed compiler 替代路徑，未降低安全防護。Linux/macOS 標準建置與讀取／預覽驗收已通過，實際抽取保持不開放。
 
 公開測試只有自製合成資料；私人遊戲內容、研究 CSV 與既有隔離材料不在候選包。詳細安裝、介面、Adapter 開發及限制請看 docs/ 與英文 README。
 
