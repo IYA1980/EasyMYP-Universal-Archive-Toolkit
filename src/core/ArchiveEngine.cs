@@ -23,6 +23,6 @@ public sealed class ArchiveEngine {
   catch(NotSupportedException e){status="unsupported";diagnostics.Add(new(status,e.Message));}
   catch(ArgumentException e){status="invalid";diagnostics.Add(new(status,e.Message));}
   catch(Exception e) when(e is IOException or UnauthorizedAccessException){status="io";diagnostics.Add(new(status,e.Message));}
-  return new("2.0.0","0.3.0-rc.3",operation,selected?.Id,status,source,probes,entries,diagnostics,selected?.Capabilities,limits,extraction);
+  return new("2.0.0","0.3.0-rc.4",operation,selected?.Id,status,source,probes,entries,diagnostics,selected?.Capabilities,limits,extraction);
  }
 }

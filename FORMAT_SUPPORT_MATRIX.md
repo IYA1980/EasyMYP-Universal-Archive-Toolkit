@@ -1,4 +1,4 @@
-# Format / Capability Matrix — v0.3.0-rc.3
+# Format / Capability Matrix — v0.3.0-rc.4
 
 |能力|MYP|ZIP|
 |---|---|---|

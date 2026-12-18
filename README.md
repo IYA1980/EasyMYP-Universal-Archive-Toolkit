@@ -1,4 +1,4 @@
-# EasyMYP Universal Archive Toolkit — v0.3.0-rc.3
+# EasyMYP Universal Archive Toolkit — v0.3.0-rc.4
 
 **Private release-candidate preparation. Not published; release readiness is BLOCKED pending a standard build/test on an officially supported host.**
 

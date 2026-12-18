@@ -1,4 +1,4 @@
-# Private candidate validation status — v0.3.0-rc.3
+# Private candidate validation status — v0.3.0-rc.4
 
 P3.1 baseline:139 local PASS/0FAIL/0SKIPPED via managed compiler, not official SDK evidence. Private repository/Actions preparation is authorized; PUBLICATION IS NOT AUTHORIZED. Manual three-platform validation is PREPARED/NOT_RUN; each job must be explicitly dispatched, Windows first. No automatic push/PR/schedule tests. Reports must distinguish FAIL/SKIPPED/NOT_RUN.
 

@@ -37,3 +37,7 @@ Also fixed watchdog fast-exit Process.WorkingSet64/kill races; one 40-iteration 
 ## 0.3.0-rc.3 — 2026-12-18 (private P3.2 preparation)
 
 Manual, single standard hosted runner per dispatch; Windows first. Fixed SDK/Node/Action commits, read-only workflow permissions, 20-minute timeout, necessary reports retained seven days, no automatic push/PR/schedule runs or package cache. Added explicit CI environment evidence. No new parser/write features. Runner results remain NOT_RUN until actual execution.
+
+## 0.3.0-rc.4 — 2026-12-18 (private CI evidence correction)
+
+Test report now records the actual loaded .NET runtime and process architecture, separately from dotnet Host/installed runtime inventory. No test removed, no safety rule or parser behavior relaxed. rc.3 successful runs retained; exact new commit is revalidated.

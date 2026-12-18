@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0-rc.3",
+  "version": "0.3.0-rc.4",
   "phase": "P3.2",
   "default_action": "DENY",
   "public_release_authorized": false,
@@ -127,8 +127,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3198,
-      "sha256": "53a2a7ae75302b975b5ede8989a199dd5254186517b15b7a7e19bd28927590ee",
+      "bytes": 3524,
+      "sha256": "9ab872a5b4e8e7d87ca97ad5d771cd65be611ce454ff789d66fad3291ba200de",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -144,7 +144,7 @@
     {
       "path": "Directory.Build.props",
       "bytes": 401,
-      "sha256": "d44dde3dee50dfc79a96e84c2463f7a116f5b749b3ee05219cbd0c8cb2bd1e5b",
+      "sha256": "2c5f46274946b1d20c604dec08eaf0b9ad8828155fbfdf39f05c5a9bb04be8a3",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -208,7 +208,7 @@
     {
       "path": "FORMAT_SUPPORT_MATRIX.md",
       "bytes": 1147,
-      "sha256": "6074c8f1cac41c2f13631ea5e8e175c87f45b7379baa506ebd25612d6a467f09",
+      "sha256": "1c0f54b2f0d75e3d90e9c45b8dea1c0c24dcc5ba70deecd3a4e03fa2ddc054e7",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -296,7 +296,7 @@
     {
       "path": "README.md",
       "bytes": 3753,
-      "sha256": "54c09d0347c80386f18c1f8f87c81207b27b55956eb0435d02cb3ceab46fd839",
+      "sha256": "b5a3027454d15443345ca74fe32e0962759e80cff7815c6533fe40d499ea21ab",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -304,7 +304,7 @@
     {
       "path": "README.zh-TW.md",
       "bytes": 2902,
-      "sha256": "09f41c7478a3b91b32762ce0ceec6ba599bdcc72968b7b89b32819e0965b38ef",
+      "sha256": "6b2bf35349cbd9a0e7affcc966c6a80ad1e9fae984744d2af76d3e1390f32abc",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -312,7 +312,7 @@
     {
       "path": "ROADMAP.md",
       "bytes": 1667,
-      "sha256": "f7af3618f334b5872a24075d0db4490b73f8c4dd5b98c538dafe839e3aafcec2",
+      "sha256": "d3548a6f80903a51e18f1966a78c61936ea9d75efc9d6059708968ab7a05a50b",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -344,7 +344,7 @@
     {
       "path": "src/cli/Program.cs",
       "bytes": 4435,
-      "sha256": "813be38a0e0efafc62d33343a96d2db94f3f21f6c07d99fad056aff065495e7f",
+      "sha256": "4fc5d6c1ec24e13fc29380441ffa96fe0e9f4580f2f6887108b20e710bd4d12d",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -360,7 +360,7 @@
     {
       "path": "src/core/ArchiveEngine.cs",
       "bytes": 3893,
-      "sha256": "1b571d6f3f91a2615ab6e398e6470db602961bd22252a125318fdc08f69c3a6a",
+      "sha256": "fa193b17f1967fce0cbbeb5c5b41090e8ea8ebd2e748df4e5f40b43329caff05",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -719,8 +719,8 @@
     },
     {
       "path": "tests/Program.cs",
-      "bytes": 7234,
-      "sha256": "845197a9e5ecca9bd91557cf76e005d38e4346140069ec0bba53d141c8d68cd4",
+      "bytes": 7462,
+      "sha256": "6c93d1daba016818885bbfc6d417cab3a199c8de1828022e396e01638216f3a7",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -760,7 +760,7 @@
     {
       "path": "THIRD_PARTY_NOTICES",
       "bytes": 2724,
-      "sha256": "284faaf5908c50ef02d59ca202e4d85b9a17fd265964ffe06f0b4be0909b60fd",
+      "sha256": "5fb3075cb8a09e6289ce1b1c90df636916293c205e196da5f872ae7a1b658f33",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false
@@ -904,7 +904,7 @@
     {
       "path": "VALIDATION_STATUS.md",
       "bytes": 696,
-      "sha256": "f971e4e518b77893f5c61c9ffcd9286d874a257afbd2d454dd404cb1b0336be1",
+      "sha256": "38d6088f3877279a6d8f714584fb7c82dadbe0d24323d087118c470c16b18b07",
       "license": "GPL-2.0-only (owned materials; third-party notices retain original rights)",
       "origin": "Reviewed new toolkit source/docs/config; P3.1 changes preserve baseline provenance",
       "publish_now": false

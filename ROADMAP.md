@@ -2,7 +2,7 @@
 
 SPDX-License-Identifier: GPL-2.0-only.
 
-- Current v0.3.0-rc.3: two real adapters, versioned read/verify/plan interface, local NTFS experimental extraction, operation budgets, watchdog and independent schema validation. Source-only private candidate; no public release.
+- Current v0.3.0-rc.4: two real adapters, versioned read/verify/plan interface, local NTFS experimental extraction, operation budgets, watchdog and independent schema validation. Source-only private candidate; no public release.
 - Release gate: standard build/tests on at least one officially supported platform, clean staging revalidation and Human review. Prepared CI is not execution evidence. Linux/macOS live extraction stays disabled until equivalent safe output handling is implemented/tested.
 - Next hardening: independent deflate corpus/fuzz scale, process isolation/OS quotas, extraction crash/race stress, broader explicit ZIP/MYP profiles, and performance/memory testing at OLG scale.
 - Later authorized phase: safe extraction on more platforms, SafeReplace with verified backups and comprehensive rollback/non-target integrity, recompression, packet rebuilding/table growth/new entries, unknown-format research and more format adapters.
